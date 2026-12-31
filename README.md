@@ -49,7 +49,7 @@ A servo motor rotates the ultrasonic sensor within a 180-degree range, enabling 
 - IoT-based monitoring
 
 ## 📷 Project Demonstration
-![Smart Blind Stick](images/stick img.jpg)
+![Smart Blind Stick](<stick img.jpg>)
 
 
 
